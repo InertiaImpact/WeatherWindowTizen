@@ -1,0 +1,27 @@
+{
+  "name": "weather-window-tv",
+  "version": "1.2.0",
+  "private": true,
+  "scripts": {
+    "check": "node --check app/app.js && node --check app/weather-motion.js",
+    "build": "node tools/build.cjs --legacy",
+    "verify": "node tools/verify.cjs",
+    "assets": "node tools/assets.cjs",
+    "vendor": "node tools/vendor.cjs",
+    "deploy": "pwsh -NoProfile -File tools/deploy.ps1",
+    "preview": "node tools/preview.cjs"
+  },
+  "dependencies": {
+    "jszip": "^3.10.1",
+    "node-forge": "^1.3.1",
+    "suncalc": "^2.1.4",
+    "three": "0.128.0",
+    "tizen": "github:reisxd/tizen.js"
+  },
+  "devDependencies": {
+    "adbhost": "^0.0.2",
+    "esbuild": "^0.28.2",
+    "playwright": "^1.57.0",
+    "sharp": "^0.35.6"
+  }
+}

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<widget xmlns="http://www.w3.org/ns/widgets" xmlns:tizen="http://tizen.org/ns/widgets" id="https://weather-window.local/app" version="1.2.0" viewmodes="maximized">
+  <tizen:application id="WthrWindow.Weather" package="WthrWindow" required_version="5.5"/>
+  <content src="index.html"/>
+  <name>Weather Window</name>
+  <icon src="icon.png"/>
+  <tizen:profile name="tv-samsung"/>
+  <tizen:privilege name="http://tizen.org/privilege/internet"/>
+  <tizen:privilege name="http://tizen.org/privilege/power"/>
+  <tizen:setting screen-orientation="landscape" context-menu="disable" background-support="disable" encryption="disable" install-location="auto" hwkey-event="enable"/>
+  <access origin="https://api.open-meteo.com" subdomains="true"/>
+  <access origin="https://geocoding-api.open-meteo.com" subdomains="true"/>
+  <access origin="https://ipwho.is" subdomains="true"/>
+  <tizen:content-security-policy>default-src 'self'; connect-src https://api.open-meteo.com https://geocoding-api.open-meteo.com https://ipwho.is; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self';</tizen:content-security-policy>
+</widget>

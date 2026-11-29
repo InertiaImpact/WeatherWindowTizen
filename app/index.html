@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=1920"><title>Weather Window</title><link rel="stylesheet" href="style.css"></head>
+<body>
+ <main id="screen">
+  <div id="sceneA" class="scene"></div><div id="sceneB" class="scene"></div>
+  <canvas id="livingLandscape" aria-hidden="true"></canvas>
+  <div id="atmosphere"></div><div id="daylight" aria-hidden="true"></div><canvas id="skyMoon" width="256" height="256" aria-hidden="true"></canvas><canvas id="weatherEffects" width="960" height="540" aria-hidden="true"></canvas><div class="shade"></div>
+  <div class="brand">WEATHER WINDOW <span id="sceneName">A moment outside</span></div>
+  <section class="weather" aria-live="polite">
+   <div id="location" class="eyebrow">YOUR WINDOW TO THE WEATHER</div>
+   <div class="reading"><span id="temperature">—</span><span id="weatherIcon"></span><div><div id="condition">Choose your location</div><div id="highLow">Press OK to get started</div></div></div>
+   <div class="details"><span id="feels"></span><span id="wind"></span><span id="humidity"></span></div>
+   <div id="moonPhase" class="moon-phase"></div><div id="forecast" class="forecast"></div><div id="freshness"></div>
+  </section>
+  <section class="clock"><div id="date"></div><div><span id="time">--:--</span><span id="period"></span></div><div class="clock-rule"></div><div id="clockNote">A LITTLE CLOSER TO OUTSIDE</div></section>
+  <div id="hint">OK · Settings <span>→ · Next landscape</span></div>
+  <section id="settings" class="hidden" aria-label="Weather settings"><div class="settings-card"><div class="eyebrow">MAKE YOURSELF AT HOME</div><h1>Your weather. Your view.</h1><p>Find a city or enter a US ZIP code.</p><label for="search">Location</label><input id="search" type="text" placeholder="City or ZIP code" autocomplete="off"><button id="auto">Use approximate location</button><button id="motion">Motion: On</button><div id="results"></div><div class="settings-actions"><button id="units">Units: Fahrenheit</button><button id="format">Clock: 12 hour</button><button id="done">Done</button></div><p id="settingsStatus">Use arrows to move · OK to select · Back to close</p><small>Weather: Open-Meteo · Approximate location: IPwho.is · Illustrative landscapes</small></div></section>
+ </main><script src="$WEBAPIS/webapis/webapis.js"></script><script src="defaults.js"></script><script src="vendor/suncalc.js"></script><script src="vendor/three.min.js"></script><script src="vendor/moon-texture.js"></script><script src="living-landscape.js"></script><script src="weather-motion.js"></script><script src="app.js"></script>
+</body></html>

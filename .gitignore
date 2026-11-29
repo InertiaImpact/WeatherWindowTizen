@@ -1,0 +1,12 @@
+node_modules/
+.local/
+dist/
+output/installation-status.json
+*.wgt
+*.p12
+*.pfx
+*.key
+*.pem
+.env
+.env.*
+!.env.example
